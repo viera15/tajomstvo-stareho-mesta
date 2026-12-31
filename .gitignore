@@ -1,0 +1,10 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.log
+.offline-build/
+balik/*
+!balik/AKO_HRAT.txt
+!balik/Tajomstvo_stareho_mesta.html
+Tajomstvo_stareho_mesta_pre_hraca.zip

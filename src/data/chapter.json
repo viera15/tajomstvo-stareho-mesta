@@ -1,0 +1,154 @@
+{
+  "id": "pracovna",
+  "title": "Archivárova pracovňa",
+  "intro": "Mestský archivár Emil Farkaš zmizol. Na stole zostali otvorené knihy a stopa po nedokončenej práci. Jeho spolupracovníčka Anna čaká pri okne. Začni tým, čo po sebe zanechal.",
+  "evidence": [
+    {
+      "id": "statement",
+      "code": "A",
+      "title": "Výpoveď Karola Szabóa",
+      "kind": "Výpoveď",
+      "text": "„Z archívu som odišiel presne o šiestej večer.“",
+      "note": "Anna zopakovala úradníkovu výpoveď, ktorú počula dnes ráno. Ide o sprostredkovanú informáciu; bude potrebné vypočuť aj jeho.",
+      "portable": false
+    },
+    {
+      "id": "visitors",
+      "code": "B",
+      "title": "Kniha návštev",
+      "kind": "Dokument",
+      "text": "14. október 1895, 19.15 — Karol Szabó. Účel návštevy: odovzdanie spisu.",
+      "note": "Záznam má čitateľný podpis. Čas označuje návštevu archívu, nie odchod.",
+      "portable": false
+    },
+    {
+      "id": "notebook",
+      "code": "C",
+      "title": "Archivárov zápisník",
+      "kind": "Predmet",
+      "text": "„14. október. Stretnutie s K. S. o 19.00. Porovnať pôvodný zápis s prepisom.“",
+      "note": "Iniciály môžu patriť Karolovi Szabóovi. Zápis dokazuje plán stretnutia, nie to, že sa uskutočnilo.",
+      "portable": true
+    },
+    {
+      "id": "receipt",
+      "code": "D",
+      "title": "Účtovný doklad",
+      "kind": "Predmet",
+      "text": "13. október 1895. Kancelárske potreby pre mestský archív: papier, atrament a obálky. Prevzatie potvrdené.",
+      "note": "Doklad je z predchádzajúceho dňa. Nepotvrdzuje, kto bol v archíve počas archivárovho zmiznutia.",
+      "portable": true
+    }
+  ],
+  "objects": [
+    {
+      "id": "visitors",
+      "label": "Kniha návštev",
+      "x": 322,
+      "y": 258,
+      "w": 58,
+      "h": 29,
+      "description": "Ťažká kniha zostala otvorená na včerajšej strane. Pri jednom z večerných záznamov je meno mestského úradníka.",
+      "evidence": "visitors"
+    },
+    {
+      "id": "notebook",
+      "label": "Archivárov zápisník",
+      "x": 407,
+      "y": 260,
+      "w": 29,
+      "h": 24,
+      "description": "Malý zápisník s ošúchaným zeleným obalom. Posledná poznámka je podčiarknutá.",
+      "evidence": "notebook"
+    },
+    {
+      "id": "receipt",
+      "label": "Účtovný doklad",
+      "x": 477,
+      "y": 271,
+      "w": 31,
+      "h": 19,
+      "description": "Medzi účtovnými knihami leží potvrdenie o nákupe. Dátum je o deň starší než ostatné stopy.",
+      "evidence": "receipt"
+    },
+    {
+      "id": "letter",
+      "label": "Roztrhnutý list",
+      "x": 275,
+      "y": 356,
+      "w": 33,
+      "h": 22,
+      "description": "Z listu zostala iba dolná polovica. Čítaš: „Pravda nie je v tom, čo bolo napísané, ale v tom, čo niekto vymazal.“ Chýba dátum aj podpis. Zatiaľ je to poznámka k prípadu, nie dôkaz o úradníkovom odchode."
+    },
+    {
+      "id": "ledger",
+      "label": "Účtovná kniha",
+      "x": 164,
+      "y": 244,
+      "w": 44,
+      "h": 28,
+      "description": "Účtovná kniha je otvorená pri záznamoch o mestských pozemkoch. Niektoré riadky sú prepísané. Ich význam bude predmetom ďalšieho vyšetrovania."
+    },
+    {
+      "id": "anna",
+      "label": "Anna Weissová",
+      "x": 568,
+      "y": 207,
+      "w": 48,
+      "h": 112,
+      "description": "Archivárova spolupracovníčka. Zdá sa unavená, no pozorne sleduje každý dokument."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "lastSeen",
+      "question": "Kedy si naposledy videla archivára?",
+      "answer": "Včera krátko pred šiestou. Ešte pracoval. Povedal, že čaká návštevu a nechce, aby ho niekto vyrušoval."
+    },
+    {
+      "id": "statement",
+      "question": "Čo povedal úradník Szabó?",
+      "answer": "Dnes ráno som ho počula povedať: „Z archívu som odišiel presne o šiestej večer.“ Viac nevysvetlil. Jeho slová ti viem zopakovať, ale najlepšie bude opýtať sa aj jeho.",
+      "evidence": "statement"
+    },
+    {
+      "id": "work",
+      "question": "Na čom Emil pracoval?",
+      "answer": "Porovnával staré záznamy o mestských pozemkoch s novými prepismi. Rozčúlilo ho, že niektoré údaje zmizli. Nikoho však predo mnou neobvinil."
+    },
+    {
+      "id": "documents",
+      "question": "Kde mám hľadať ďalšie stopy?",
+      "answer": "Kniha návštev je na veľkom stole. Vedľa nej má Emil svoj zelený zápisník. Pozri si aj voľný doklad napravo; dátumy nám pomôžu oddeliť súvisiace udalosti."
+    },
+    {
+      "id": "return",
+      "question": "Ako vysvetlíš rozpor v čase návštevy?",
+      "requires": "contradiction",
+      "answer": "Teraz si spomínam: keď som sa okolo štvrť na osem vracala po šál, videla som Szabóa znovu vo vstupnej chodbe. Mohol o šiestej odísť a neskôr sa vrátiť. Kniha návštev tomu zodpovedá. Prečo návrat ráno nespomenul, to musí vysvetliť on."
+    }
+  ],
+  "deduction": {
+    "id": "contradiction",
+    "requires": ["statement", "visitors"],
+    "title": "Nevysvetlená večerná návšteva",
+    "text": "Výpoveď o odchode o 18.00 nevysvetľuje zápis o návšteve o 19.15. Je potrebné preveriť možný návrat. Rozpor sám osebe nedokazuje klamstvo ani vinu."
+  },
+  "hypotheses": [
+    {
+      "id": "return",
+      "text": "Preveriť Szabóov návrat a dôvod večerného stretnutia.",
+      "correct": true
+    },
+    {
+      "id": "guilt",
+      "text": "Uzavrieť, že Szabó spôsobil archivárovo zmiznutie.",
+      "correct": false
+    },
+    {
+      "id": "receipt",
+      "text": "Považovať nákup kancelárskych potrieb za vysvetlenie zmiznutia.",
+      "correct": false
+    }
+  ]
+}
